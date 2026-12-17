@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": "bash .cursor/hooks/require-security-review.sh",
+        "matcher": "git\\s+(commit|push)",
+        "failClosed": true
+      }
+    ],
+    "afterShellExecution": [
+      {
+        "command": "bash .cursor/hooks/refresh-security-review-stamp.sh",
+        "matcher": "git\\s+commit",
+        "timeout": 15
+      }
+    ]
+  }
+}

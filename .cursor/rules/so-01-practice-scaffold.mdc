@@ -1,0 +1,24 @@
+---
+description: SO-01 practice lesson — Doc 14 layout, teach each step
+alwaysApply: true
+---
+
+# SignOff SO-01 — practice scaffold
+
+## How to work with the user
+- Treat coding as a **practice lesson**.
+- After each small step, explain in simple words what was added and why.
+- Do not dump huge files without teaching.
+- Explain Go syntax or tools when first used, and why they were chosen.
+
+## Ticket + docs
+- Active ticket: **SO-01** (scaffold + health).
+- Follow `docs/sign-off/14-go-package-layout.md` and `docs/project/tickets/SO-01-scaffold.md`.
+- Stack: Go API, Vite app stub OK, Postgres via Compose, public OSS MVP.
+
+## Architecture rules (Doc 14 / ADR 001)
+- Light commands — **not** full CQRS / MediatR libraries.
+- HTTP stays thin; business rules live in `internal/commands` (and queries).
+- Layout root: `services/api` (Go module), `apps/web` (Vite), optional `apps/marketing` later.
+- Prefer `internal/` packages; no hexagonal ports/adapters explosion for MVP.
+- Done for SO-01: compose healthy, empty API boots, `GET /api/v1/health`, README run steps.

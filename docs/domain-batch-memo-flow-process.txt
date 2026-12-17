@@ -1,0 +1,744 @@
+Checked 1000 names
+Free .com: 151
+Free .dev (com taken, sampled strong): 432
+Free both: 151
+
+=== FREE .COM ===
+fluoops.com
+memoops.com
+memosop.com
+sopflux.com
+sopmemo.com
+soppath.com
+sopproc.com
+flowordo.com
+fluoflux.com
+fluolane.com
+fluomemo.com
+fluopath.com
+fluopipe.com
+fluoproc.com
+fluxproc.com
+gressops.com
+laneproc.com
+memoopus.com
+memoordo.com
+memoproc.com
+notalane.com
+notaproc.com
+opusproc.com
+ordolane.com
+ordomemo.com
+ordoproc.com
+pathproc.com
+pipememo.com
+pipeproc.com
+procflux.com
+procmemo.com
+briefproc.com
+chainproc.com
+cursusops.com
+fluopulse.com
+fluoroute.com
+formalane.com
+formamemo.com
+formaproc.com
+memoforma.com
+memomodus.com
+memoraops.com
+moduslane.com
+modusmemo.com
+modusproc.com
+ordostack.com
+queuememo.com
+queuepipe.com
+queueproc.com
+routeproc.com
+stackproc.com
+transopus.com
+fluostream.com
+fluxflowhq.com
+gressopath.com
+gressoproc.com
+memoflowhq.com
+memopraxis.com
+memorapipe.com
+memoraproc.com
+memoschema.com
+praxislane.com
+praxismemo.com
+procflowhq.com
+schemamemo.com
+schemaproc.com
+streammemo.com
+streamproc.com
+workflowum.com
+memorachain.com
+memorapulse.com
+memoraroute.com
+memorastack.com
+memorastream.com
+fluoal.com
+fluoin.com
+fluoio.com
+fluook.com
+fluoon.com
+fluoum.com
+fluoup.com
+fluovo.com
+laneok.com
+laneor.com
+memorq.com
+memoum.com
+modusr.com
+modusz.com
+neosop.com
+notaal.com
+notaer.com
+notaor.com
+okproc.com
+opsous.com
+opsral.com
+opusro.com
+ordoal.com
+ordoum.com
+procva.com
+procvo.com
+synsop.com
+actoops.com
+briefno.com
+briefva.com
+fluoana.com
+fluoena.com
+fluoify.com
+fluoium.com
+fluoiva.com
+fluokit.com
+fluonod.com
+fluoous.com
+fluoout.com
+fluoura.com
+fluoway.com
+fluoyes.com
+fluxral.com
+fluxyes.com
+formaor.com
+laneana.com
+laneium.com
+laneiva.com
+lanenod.com
+laneous.com
+laneura.com
+laneyes.com
+memoana.com
+memoena.com
+memonod.com
+memoous.com
+modusal.com
+modusna.com
+modusno.com
+modusor.com
+modusra.com
+modusro.com
+modusum.com
+modusvo.com
+neoordo.com
+nodmemo.com
+nodproc.com
+notaana.com
+notaena.com
+notaium.com
+notaiva.com
+notaora.com
+notaous.com
+novasop.com
+novosop.com
+omnisop.com
+opusena.com
+
+=== FREE BOTH .COM+.DEV ===
+fluoops.com + fluoops.dev
+memoops.com + memoops.dev
+memosop.com + memosop.dev
+sopflux.com + sopflux.dev
+sopmemo.com + sopmemo.dev
+soppath.com + soppath.dev
+sopproc.com + sopproc.dev
+flowordo.com + flowordo.dev
+fluoflux.com + fluoflux.dev
+fluolane.com + fluolane.dev
+fluomemo.com + fluomemo.dev
+fluopath.com + fluopath.dev
+fluopipe.com + fluopipe.dev
+fluoproc.com + fluoproc.dev
+fluxproc.com + fluxproc.dev
+gressops.com + gressops.dev
+laneproc.com + laneproc.dev
+memoopus.com + memoopus.dev
+memoordo.com + memoordo.dev
+memoproc.com + memoproc.dev
+notalane.com + notalane.dev
+notaproc.com + notaproc.dev
+opusproc.com + opusproc.dev
+ordolane.com + ordolane.dev
+ordomemo.com + ordomemo.dev
+ordoproc.com + ordoproc.dev
+pathproc.com + pathproc.dev
+pipememo.com + pipememo.dev
+pipeproc.com + pipeproc.dev
+procflux.com + procflux.dev
+procmemo.com + procmemo.dev
+briefproc.com + briefproc.dev
+chainproc.com + chainproc.dev
+cursusops.com + cursusops.dev
+fluopulse.com + fluopulse.dev
+fluoroute.com + fluoroute.dev
+formalane.com + formalane.dev
+formamemo.com + formamemo.dev
+formaproc.com + formaproc.dev
+memoforma.com + memoforma.dev
+memomodus.com + memomodus.dev
+memoraops.com + memoraops.dev
+moduslane.com + moduslane.dev
+modusmemo.com + modusmemo.dev
+modusproc.com + modusproc.dev
+ordostack.com + ordostack.dev
+queuememo.com + queuememo.dev
+queuepipe.com + queuepipe.dev
+queueproc.com + queueproc.dev
+routeproc.com + routeproc.dev
+stackproc.com + stackproc.dev
+transopus.com + transopus.dev
+fluostream.com + fluostream.dev
+fluxflowhq.com + fluxflowhq.dev
+gressopath.com + gressopath.dev
+gressoproc.com + gressoproc.dev
+memoflowhq.com + memoflowhq.dev
+memopraxis.com + memopraxis.dev
+memorapipe.com + memorapipe.dev
+memoraproc.com + memoraproc.dev
+memoschema.com + memoschema.dev
+praxislane.com + praxislane.dev
+praxismemo.com + praxismemo.dev
+procflowhq.com + procflowhq.dev
+schemamemo.com + schemamemo.dev
+schemaproc.com + schemaproc.dev
+streammemo.com + streammemo.dev
+streamproc.com + streamproc.dev
+workflowum.com + workflowum.dev
+memorachain.com + memorachain.dev
+memorapulse.com + memorapulse.dev
+memoraroute.com + memoraroute.dev
+memorastack.com + memorastack.dev
+memorastream.com + memorastream.dev
+fluoal.com + fluoal.dev
+fluoin.com + fluoin.dev
+fluoio.com + fluoio.dev
+fluook.com + fluook.dev
+fluoon.com + fluoon.dev
+fluoum.com + fluoum.dev
+fluoup.com + fluoup.dev
+fluovo.com + fluovo.dev
+laneok.com + laneok.dev
+laneor.com + laneor.dev
+memorq.com + memorq.dev
+memoum.com + memoum.dev
+modusr.com + modusr.dev
+modusz.com + modusz.dev
+neosop.com + neosop.dev
+notaal.com + notaal.dev
+notaer.com + notaer.dev
+notaor.com + notaor.dev
+okproc.com + okproc.dev
+opsous.com + opsous.dev
+opsral.com + opsral.dev
+opusro.com + opusro.dev
+ordoal.com + ordoal.dev
+ordoum.com + ordoum.dev
+procva.com + procva.dev
+procvo.com + procvo.dev
+synsop.com + synsop.dev
+actoops.com + actoops.dev
+briefno.com + briefno.dev
+briefva.com + briefva.dev
+fluoana.com + fluoana.dev
+fluoena.com + fluoena.dev
+fluoify.com + fluoify.dev
+fluoium.com + fluoium.dev
+fluoiva.com + fluoiva.dev
+fluokit.com + fluokit.dev
+fluonod.com + fluonod.dev
+fluoous.com + fluoous.dev
+fluoout.com + fluoout.dev
+fluoura.com + fluoura.dev
+fluoway.com + fluoway.dev
+fluoyes.com + fluoyes.dev
+fluxral.com + fluxral.dev
+fluxyes.com + fluxyes.dev
+formaor.com + formaor.dev
+laneana.com + laneana.dev
+laneium.com + laneium.dev
+laneiva.com + laneiva.dev
+lanenod.com + lanenod.dev
+laneous.com + laneous.dev
+laneura.com + laneura.dev
+laneyes.com + laneyes.dev
+memoana.com + memoana.dev
+memoena.com + memoena.dev
+memonod.com + memonod.dev
+memoous.com + memoous.dev
+modusal.com + modusal.dev
+modusna.com + modusna.dev
+modusno.com + modusno.dev
+modusor.com + modusor.dev
+modusra.com + modusra.dev
+modusro.com + modusro.dev
+modusum.com + modusum.dev
+modusvo.com + modusvo.dev
+neoordo.com + neoordo.dev
+nodmemo.com + nodmemo.dev
+nodproc.com + nodproc.dev
+notaana.com + notaana.dev
+notaena.com + notaena.dev
+notaium.com + notaium.dev
+notaiva.com + notaiva.dev
+notaora.com + notaora.dev
+notaous.com + notaous.dev
+novasop.com + novasop.dev
+novosop.com + novosop.dev
+omnisop.com + omnisop.dev
+opusena.com + opusena.dev
+
+=== FREE .DEV (com taken) ===
+opusops.dev
+modusops.dev
+sopstack.dev
+sops.dev
+opsops.dev
+sopops.dev
+yesops.dev
+cursops.dev
+flowops.dev
+flowsop.dev
+fluxops.dev
+laneops.dev
+notaops.dev
+opsflow.dev
+opsflux.dev
+opslane.dev
+opsmemo.dev
+opspath.dev
+opsproc.dev
+ordoops.dev
+pathops.dev
+pipeops.dev
+process.dev
+procops.dev
+sopflow.dev
+sopsoft.dev
+briefops.dev
+chainops.dev
+flowflux.dev
+flowlane.dev
+flowmemo.dev
+flowopus.dev
+flowpath.dev
+flowpipe.dev
+flowproc.dev
+fluoflow.dev
+fluxflow.dev
+fluxlane.dev
+fluxmemo.dev
+fluxpath.dev
+fluxpipe.dev
+formaops.dev
+laneflow.dev
+laneflux.dev
+lanememo.dev
+memoflow.dev
+memoflux.dev
+memolane.dev
+memopath.dev
+memopipe.dev
+notaflow.dev
+notaflux.dev
+notamemo.dev
+opsstack.dev
+opusflow.dev
+opusflux.dev
+opuslane.dev
+opusmemo.dev
+opuspath.dev
+ordoflow.dev
+ordoflux.dev
+pathflow.dev
+pathflux.dev
+pathmemo.dev
+pipeflow.dev
+pipeflux.dev
+processa.dev
+processo.dev
+processr.dev
+processy.dev
+procflow.dev
+prochain.dev
+proclane.dev
+procpath.dev
+pulseops.dev
+queueops.dev
+routeops.dev
+stackops.dev
+transops.dev
+workflow.dev
+flow.dev
+flux.dev
+memo.dev
+opsq.dev
+opsr.dev
+opsx.dev
+opsz.dev
+opus.dev
+proc.dev
+chain.dev
+coops.dev
+doops.dev
+flowq.dev
+flowr.dev
+flows.dev
+flowx.dev
+flowz.dev
+fluxa.dev
+fluxi.dev
+fluxo.dev
+fluxq.dev
+fluxr.dev
+fluxx.dev
+fluxz.dev
+goops.dev
+loops.dev
+memoq.dev
+memor.dev
+memos.dev
+memox.dev
+memoy.dev
+memoz.dev
+modus.dev
+myops.dev
+nuops.dev
+okops.dev
+opsal.dev
+opser.dev
+opsio.dev
+opsly.dev
+opsna.dev
+opsno.dev
+opsor.dev
+opsos.dev
+opsra.dev
+opsro.dev
+opsum.dev
+opsva.dev
+opsvo.dev
+opusq.dev
+opusr.dev
+opusx.dev
+opusz.dev
+proca.dev
+proci.dev
+proco.dev
+procq.dev
+procr.dev
+procs.dev
+procx.dev
+procz.dev
+pulse.dev
+reops.dev
+route.dev
+chains.dev
+coflow.dev
+coflux.dev
+comemo.dev
+coopus.dev
+coproc.dev
+doflow.dev
+doflux.dev
+domemo.dev
+doopus.dev
+doproc.dev
+flowal.dev
+flower.dev
+flowgo.dev
+flowin.dev
+flowio.dev
+flowit.dev
+flowly.dev
+flowme.dev
+flowna.dev
+flowno.dev
+flowok.dev
+flowon.dev
+flowor.dev
+flowos.dev
+flowra.dev
+flowro.dev
+flowum.dev
+flowup.dev
+flowus.dev
+flowva.dev
+flowvo.dev
+fluxal.dev
+fluxer.dev
+fluxgo.dev
+fluxin.dev
+fluxio.dev
+fluxit.dev
+fluxly.dev
+fluxme.dev
+fluxna.dev
+fluxno.dev
+fluxok.dev
+fluxon.dev
+fluxor.dev
+fluxos.dev
+fluxra.dev
+fluxro.dev
+fluxum.dev
+fluxup.dev
+fluxus.dev
+fluxva.dev
+fluxvo.dev
+getops.dev
+goflow.dev
+goflux.dev
+gomemo.dev
+goopus.dev
+goproc.dev
+lexops.dev
+loopus.dev
+memoal.dev
+memoer.dev
+memogo.dev
+memoin.dev
+memoio.dev
+memoit.dev
+memoly.dev
+memome.dev
+memona.dev
+memono.dev
+memook.dev
+memoon.dev
+memoor.dev
+memoos.dev
+memora.dev
+memori.dev
+memoro.dev
+memorz.dev
+memoup.dev
+memous.dev
+memova.dev
+memovo.dev
+modusq.dev
+modusx.dev
+myflow.dev
+myflux.dev
+mymemo.dev
+myopus.dev
+myproc.dev
+neoops.dev
+nodops.dev
+nuflow.dev
+nuflux.dev
+numemo.dev
+nuopus.dev
+nuproc.dev
+okflow.dev
+okflux.dev
+okmemo.dev
+opsana.dev
+opsbox.dev
+opsena.dev
+opshub.dev
+opsify.dev
+opsium.dev
+opsiva.dev
+opskit.dev
+opslab.dev
+opsora.dev
+opsura.dev
+opsway.dev
+opusal.dev
+opuser.dev
+opusio.dev
+opusly.dev
+opusna.dev
+opusno.dev
+opusor.dev
+opusra.dev
+opusum.dev
+opusva.dev
+opusvo.dev
+procal.dev
+procer.dev
+procio.dev
+procly.dev
+procna.dev
+procno.dev
+procor.dev
+procos.dev
+procra.dev
+procro.dev
+procum.dev
+proops.dev
+pulsem.dev
+pulses.dev
+reflow.dev
+reflux.dev
+rememo.dev
+reopus.dev
+reproc.dev
+routes.dev
+synops.dev
+theops.dev
+uniops.dev
+viaops.dev
+actaops.dev
+autoops.dev
+chainal.dev
+chainer.dev
+chaingo.dev
+chainin.dev
+chainio.dev
+chainit.dev
+chainly.dev
+chainme.dev
+chainna.dev
+chainno.dev
+chainok.dev
+chainon.dev
+chainor.dev
+chainos.dev
+chainra.dev
+chainro.dev
+chainum.dev
+chainup.dev
+chainus.dev
+chainva.dev
+chainvo.dev
+cochain.dev
+codiops.dev
+comodus.dev
+copulse.dev
+coroute.dev
+dochain.dev
+domodus.dev
+dopulse.dev
+doroute.dev
+ductops.dev
+easyops.dev
+fastops.dev
+fiatops.dev
+fileops.dev
+flowana.dev
+flowbox.dev
+flowena.dev
+flowhub.dev
+flowify.dev
+flowium.dev
+flowiva.dev
+flowkit.dev
+flowlab.dev
+flownod.dev
+flowora.dev
+flowous.dev
+flowout.dev
+flowral.dev
+flowura.dev
+flowvia.dev
+flowway.dev
+flowyes.dev
+fluxana.dev
+fluxbox.dev
+fluxena.dev
+fluxhub.dev
+fluxify.dev
+fluxium.dev
+fluxiva.dev
+fluxkit.dev
+fluxlab.dev
+fluxnod.dev
+fluxora.dev
+fluxous.dev
+fluxout.dev
+fluxura.dev
+fluxway.dev
+formops.dev
+getflow.dev
+getflux.dev
+getmemo.dev
+getopus.dev
+getproc.dev
+gochain.dev
+gomodus.dev
+gopulse.dev
+goroute.dev
+iterops.dev
+lexflow.dev
+lexflux.dev
+lexiops.dev
+lexmemo.dev
+lexproc.dev
+liveops.dev
+loopops.dev
+markops.dev
+memobox.dev
+memohub.dev
+memoify.dev
+memoium.dev
+memoiva.dev
+memolab.dev
+memoora.dev
+memoout.dev
+memorae.dev
+memoral.dev
+memoura.dev
+memovia.dev
+memoway.dev
+memoyes.dev
+metaops.dev
+miniops.dev
+moduser.dev
+modusio.dev
+modusly.dev
+modusva.dev
+mychain.dev
+mymodus.dev
+mypulse.dev
+myroute.dev
+neoflow.dev
+neoflux.dev
+neomemo.dev
+neoopus.dev
+neoproc.dev
+nodflow.dev
+nodflux.dev
+noteops.dev
+novaops.dev
+novoops.dev
+nuchain.dev
+numodus.dev
+nupulse.dev
+nuroute.dev
+omniops.dev
+openops.dev
+opsbase.dev
+opscore.dev
+opsdesk.dev
+opsgate.dev
+opsline.dev
+opsroom.dev
+opssoft.dev
+opswork.dev
+opusana.dev
+opushub.dev
+opusify.dev
+opusium.dev
